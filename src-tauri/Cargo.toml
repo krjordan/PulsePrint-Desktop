@@ -24,7 +24,7 @@ serde = { version = "1.0", features = ["derive"] }
 log = "0.4"
 tauri = { version = "2.6.2", features = ["wry", "devtools"] }
 tauri-plugin-log = "2"
-rumqttc = { version = "0.24", features = ["use-rustls"] }
+rumqttc = { version = "0.25", features = ["use-rustls"] }
 tokio = { version = "1.0", features = ["full"] }
 uuid = { version = "1.0", features = ["v4"] }
 chrono = { version = "0.4", features = ["serde"] }
